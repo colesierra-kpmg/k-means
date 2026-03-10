@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+venv/
+*.pyc
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
